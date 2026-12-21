@@ -138,9 +138,9 @@ export function renderBoard(svg, state, callbacks = {}) {
           }
         });
       } else {
-        g.appendChild(svgEl('circle', { cx: x, cy: y + 1.5, r: 13, fill: 'rgba(0,0,0,0.16)' }));
+        g.appendChild(svgEl('circle', { cx: x, cy: y + 1.5, r: 10, fill: 'rgba(0,0,0,0.16)' }));
         g.appendChild(svgEl('circle', {
-          cx: x, cy: y, r: 12.5,
+          cx: x, cy: y, r: 9.5,
           fill: val === BLACK ? '#1a1d20' : '#ffffff',
           stroke: isWin ? '#e11d48' : (val === BLACK ? '#111315' : '#8c959f'),
           'stroke-width': isWin ? 3 : 1.3

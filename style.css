@@ -209,7 +209,7 @@ header h1 {
   border-radius: 12px;
   padding: 8px;
   overflow: auto;
-  max-height: 75vh;
+  max-height: 80vh;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -306,9 +306,16 @@ svg#board-svg {
 }
 
 .result-actions {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   display: none;
+  padding: 80px 60px;
   gap: 10px;
+  background: #94a3b8c0;
   justify-content: center;
+  border-radius: 12px;
 }
 
 .result-actions.visible {

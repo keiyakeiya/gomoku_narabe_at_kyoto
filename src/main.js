@@ -1,4 +1,4 @@
-import { BLACK } from './config.js';
+import { BLACK, ORIGIN_X, ORIGIN_Y, COLS, ROWS, CELL_SIZE } from './config.js';
 import { GameController } from './game.js';
 
 const setupPanel = document.getElementById('setup-panel');
@@ -47,8 +47,17 @@ function bindSegmented(containerId, onChange) {
   });
 }
 
+function syncViewBox() {
+  const padRight = 48;
+  const padBottom = 48;
+  const width = ORIGIN_X + (COLS - 1) * CELL_SIZE + padRight;
+  const height = ORIGIN_Y + (ROWS - 1) * CELL_SIZE + padBottom;
+  boardSvg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+}
+
 bindSegmented('color-select', val => game.setPlayerColor(val));
 bindSegmented('difficulty-select', val => game.setDifficulty(val));
+syncViewBox()
 
 document.getElementById('toggle-grid').addEventListener('change', e => {
   game.setDisplayOptions({ showGrid: e.target.checked });

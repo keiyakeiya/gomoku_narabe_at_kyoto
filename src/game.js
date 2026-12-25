@@ -17,8 +17,8 @@ export class GameController {
     this.lastMove = null;
     this.winningLine = null;
     this.cpuTimer = null;
-    this.showGrid = true;
-    this.showInvalid = true;
+    this.showGrid = false;
+    this.showInvalid = false;
   }
 
   setPlayerColor(color) {

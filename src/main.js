@@ -59,14 +59,6 @@ bindSegmented('color-select', val => game.setPlayerColor(val));
 bindSegmented('difficulty-select', val => game.setDifficulty(val));
 syncViewBox()
 
-document.getElementById('toggle-grid').addEventListener('change', e => {
-  game.setDisplayOptions({ showGrid: e.target.checked });
-});
-
-document.getElementById('toggle-invalid').addEventListener('change', e => {
-  game.setDisplayOptions({ showInvalid: e.target.checked });
-});
-
 document.getElementById('start-btn').addEventListener('click', () => {
   setupPanel.style.display = 'none';
   gameArea.style.display = 'flex';

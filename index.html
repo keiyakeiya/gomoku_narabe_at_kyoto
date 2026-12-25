@@ -3,14 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>烏丸御池 五目並べ（45度斜め判定版）</title>
+  <title>五目並べ@京都</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>烏丸御池 五目並べ</h1>
-      <div class="subtitle">通り単位判定（ダミー行スキップ＋45度斜め限定）</div>
+      <h1>五目並べ@京都</h1>
     </header>
 
     <section id="setup-panel" class="card setup-panel">
@@ -42,14 +41,6 @@
         </div>
         <div class="toolbar-actions">
           <span id="status-meta" class="status-meta">難易度：普通</span>
-          <label class="toggle-label">
-            <input type="checkbox" id="toggle-grid" checked>
-            方眼グリッド
-          </label>
-          <label class="toggle-label">
-            <input type="checkbox" id="toggle-invalid" checked>
-            置けない交点
-          </label>
         </div>
       </div>
 
@@ -61,10 +52,6 @@
         <div>
           判定座標：<span id="hover-coord" class="intersection-name">－</span>
           ／ 交差点：<span id="hover-info" class="intersection-name">－</span>
-        </div>
-        <div class="legend">
-          <span class="legend-item"><span class="legend-dot"></span>置ける交差点</span>
-          <span class="legend-item"><span class="legend-x">×</span>置けない交点</span>
         </div>
       </div>
 
